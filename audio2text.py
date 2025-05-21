@@ -68,7 +68,6 @@ if __name__ == "__main__":
     if  os.path.isfile(audio_file):
         transcription = transcribe_audio_hf(audio_file, model_name="openai/whisper-base", language="ar")
         if transcription:
-            # Step 4: Write the transcribed text to a file
             write_text_to_file(transcription, output_transcription_file)
         else:
             print("No transcription was generated.")
