@@ -2,9 +2,9 @@
 
 ```shell
    # create a virtual environment
-   python3 -m venv .env
+   python3 -m venv .venv
    # activate the virtual environment
-   source .env/bin/activate
+   source .venv/bin/activate
    # install prerequisites -  mostly HF
    pip install -r requirements.txt
    # run model openai/whisper-base - need to try others
